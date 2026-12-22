@@ -12,7 +12,7 @@
 
 <p align="center"><a href="https://github.com/erh6/orbit/releases/latest"><b>Download the setup file</b></a></p>
 
-<p align="center"><img src="pictures/preview.webp" width="900" alt="Orbit's window growing from a notch, with Home, Clips and Settings"></p>
+<p align="center"><img src="pictures/preview.webp" width="100%" alt="Orbit's window growing from a notch, with Home, Clips and Settings"></p>
 
 ## What it does
 
@@ -23,15 +23,42 @@
 - **An editor built in.** Trim, split, speed, crop, 9:16, text, stickers, blur and transitions.
 - **Quiet.** One small line says "Clip saved". It makes no sound and never shows in your recordings.
 
-| | |
-|---|---|
-| ![Clips](pictures/clips.png) | ![Editor](pictures/editor.png) |
-| **Clips** | **Editor, Simple** |
-| ![Advanced editor](pictures/advanced.png) | ![Settings](pictures/settings.png) |
-| **Editor, Advanced** | **Settings** |
+## A look inside
 
-<p align="center"><img src="pictures/saved.png" width="280" alt="Clip saved"> <img src="pictures/menu.png" width="298" alt="The tray menu"></p>
-<p align="center"><sub>The scenes and clips in these pictures are drawn samples.</sub></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="pictures/clips.png" alt="Clips"><br>
+      <b>Clips</b><br>Everything you saved, by day, with search, folders and stars.
+    </td>
+    <td width="50%" valign="top">
+      <img src="pictures/settings.png" alt="Settings"><br>
+      <b>Settings</b><br>Turn the dial to a category and click it.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="pictures/editor.png" alt="Simple editor"><br>
+      <b>Simple editor</b><br>Trim, split, change the speed and the sound, then export.
+    </td>
+    <td width="50%" valign="top">
+      <img src="pictures/advanced.png" alt="Advanced editor"><br>
+      <b>Advanced editor</b><br>Every sound track, plus text, captions, stickers, blur and more.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="pictures/quality.png" alt="Quality"><br>
+      <b>Quality</b><br>From light files to 50 Mbps, in AV1, HEVC or H.264.
+    </td>
+    <td width="50%" valign="top">
+      <img src="pictures/small.png" alt="While you play"><br>
+      <b>While you play</b><br>The save bar in the corner, and the menu by the clock.
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>The clips and scenes in these pictures are drawn samples.</sub></p>
 
 ## Status
 
@@ -47,13 +74,13 @@ What changed in each version is in the [changelog](CHANGELOG.md).
 
 ## How light
 
-Measured with version 0.2.0 on an RTX 4060 Ti at 1440p 60 fps, with a test scene that keeps the graphics card fully busy:
+Measured with version 0.3.0 on an RTX 4060 Ti at 1440p 60 fps, with a test scene that keeps the graphics card fully busy:
 
 | | |
 |---|---|
-| Processor | about 3 % of **one** core |
+| Processor | 2.6 % of **one** core |
 | Memory, without the replay | about 32 MB |
-| Frames per second | 124.6 without Orbit, 119.9 while it records |
+| Frames per second | 124 without Orbit, 120 while it records |
 | Saving a clip of about 25 seconds | about 0.2 seconds |
 
 Your numbers depend on your PC and the game. The replay itself is kept in memory or on disk, as you choose.
@@ -73,7 +100,7 @@ Your numbers depend on your PC and the game. The replay itself is kept in memory
 <details><summary><b>Where are my clips?</b></summary><br>In your Videos folder, unless you choose another one in Settings, Saving. Orbit never uploads them.</details>
 <details><summary><b>Can I use it with anti-cheat?</b></summary><br>Orbit uses Windows' own screen capture and doesn't touch the game. No game's anti-cheat has been tested with it, though.</details>
 <details><summary><b>A clip doesn't play somewhere?</b></summary><br>Orbit records HEVC by default, which some apps can't play. Export an H.264 copy in the editor, or choose H.264 in Settings, Quality.</details>
-<details><summary><b>Is it open source?</b></summary><br>No. Orbit is free, and its source code isn't published. The libraries it uses are listed, with their licenses, in its folder.</details>
+<details><summary><b>Is it open source?</b></summary><br>No. Orbit is [free to use](LICENSE.txt), and its source code isn't published. The libraries it uses are listed, with their licenses, in its folder.</details>
 
 ## Found a problem, or have an idea?
 

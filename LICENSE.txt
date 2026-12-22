@@ -1,0 +1,20 @@
+Orbit license
+
+Copyright (c) 2026 erh6. All rights reserved.
+
+Orbit is free to use. You may:
+
+- install and use it, on any number of computers, for any purpose, also to
+  make videos you earn money with;
+- share the setup file, unchanged and free of charge.
+
+You may not sell Orbit, change it, or share a changed version, without written
+permission. What you record and make with Orbit is yours.
+
+Orbit contains libraries made by others. They keep their own licenses, which
+are in "THIRD-PARTY-NOTICES.md" and "Library licenses.txt". Nothing here limits
+the rights those licenses give you.
+
+ORBIT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+TO THE EXTENT THE LAW ALLOWS, ITS AUTHOR IS NOT LIABLE FOR ANY CLAIM OR DAMAGE
+THAT COMES FROM ORBIT OR ITS USE.
