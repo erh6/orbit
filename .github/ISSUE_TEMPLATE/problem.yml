@@ -1,0 +1,32 @@
+name: Something doesn't work
+description: A crash, a clip that went wrong, or anything that isn't as it should be
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you got.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Orbit version
+      description: Settings, General, About
+    validations: { required: true }
+  - type: dropdown
+    id: card
+    attributes:
+      label: Graphics card
+      options: [NVIDIA, AMD, Intel, More than one, I don't know]
+    validations: { required: true }
+  - type: input
+    id: model
+    attributes:
+      label: Its model, and the game or app
+      placeholder: RTX 4060 Ti, and the game's name
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: From %LOCALAPPDATA%\Orbit\logs. It contains folder and file names, so look through it first. This page is public.
