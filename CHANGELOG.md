@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+
+- **Bigger video in the editor.** In Advanced, drag the grips beside the video and above the timeline to resize the panels. Double-click a grip to reset it. Orbit remembers your sizes.
+- **New Media panel.** Your clips are picture cards, the tools are icon tiles, and Add opens a picture grid with search.
+- **Smoother curves.** The window keeps its shape, with cleaner corners and one even outline up to the top of the screen.
+
 ## 0.3.0
 
 The first public version.
